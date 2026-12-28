@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keystone: civil engineering, finally intelligent</title>
+<meta name="description" content="AI software and field hardware for roads, bridges and buildings, from the first calculation to the last inspection.">
+<meta name="theme-color" content="#e2d3b8">
+<meta property="og:title" content="Keystone">
+<meta property="og:description" content="AI software and field hardware for roads, bridges and buildings, from the first calculation to the last inspection.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(bricolage.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--sand:#e2d3b8;--stone:#c5ae88;--navy:#152a4a;--rust:#a0461f}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--sand);color:var(--navy);font-family:"Bricolage Grotesque",system-ui,sans-serif;overflow-x:hidden}
+header,main{width:100%;padding-inline:clamp(22px,5.5vw,88px)}
+header{padding-top:clamp(22px,3.4vw,44px);font-size:clamp(1.4rem,2vw,1.75rem);font-weight:700;letter-spacing:-.02em}
+main{flex:1;padding-block:clamp(40px,7vh,88px) clamp(56px,9vh,104px)}
+h1{max-width:21em;font-size:clamp(2rem,4.3vw,4.1rem);font-weight:600;line-height:1.08;letter-spacing:-.028em;text-wrap:balance}
+main p{margin-top:clamp(22px,3vh,34px);font:clamp(1.08rem,1.4vw,1.3rem)/1.55 Georgia,serif;max-width:34em}
+.bridge{display:block;width:100%;height:clamp(230px,43vh,460px);overflow:visible;flex:none;background:linear-gradient(var(--navy) 0 0)}
+.wall{fill:var(--navy)}.open{fill:var(--sand)}
+.stone{fill:var(--stone);stroke:var(--navy);stroke-width:4}
+.key{fill:var(--rust);stroke:var(--navy);stroke-width:4}
+@media(prefers-reduced-motion:no-preference){
+.stone{animation:set .45s calc(var(--n)*90ms) ease-out both}
+.key{animation:drop .7s 950ms cubic-bezier(.5,0,.3,1) both}
+@keyframes set{from{opacity:0}}
+@keyframes drop{from{opacity:0;transform:translateY(-90px)}40%{opacity:1}}
+}
+</style>
+</head>
+<body>
+  <header>Keystone</header>
+  <main>
+    <h1>AI software and field hardware for roads, bridges and buildings, from the first calculation to the last inspection.</h1>
+    <p>Civil engineering, finally intelligent. We are building Keystone now, and the full website will open here when it is ready.</p>
+  </main>
+  <svg class="bridge" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A stone arch bridge with its keystone set in place">
+      <rect class="wall" x="-2000" width="5440" height="460"/>
+      <circle class="open" cx="720" cy="890" r="760"/>
+      <path class="stone" style="--n:0" d="M49.0 533.2L-26.1 493.3A845 845 0 0 1 30.3 401.8L99.7 450.9A760 760 0 0 0 49.0 533.2Z"/>
+      <path class="stone" style="--n:1" d="M99.7 450.9L30.3 401.8A845 845 0 0 1 97.9 318.2L160.5 375.7A760 760 0 0 0 99.7 450.9Z"/>
+      <path class="stone" style="--n:2" d="M160.5 375.7L97.9 318.2A845 845 0 0 1 175.5 243.8L230.3 308.8A760 760 0 0 0 160.5 375.7Z"/>
+      <path class="stone" style="--n:3" d="M230.3 308.8L175.5 243.8A845 845 0 0 1 262.0 179.9L308.0 251.3A760 760 0 0 0 230.3 308.8Z"/>
+      <path class="stone" style="--n:4" d="M308.0 251.3L262.0 179.9A845 845 0 0 1 355.8 127.5L392.5 204.2A760 760 0 0 0 308.0 251.3Z"/>
+      <path class="stone" style="--n:5" d="M392.5 204.2L355.8 127.5A845 845 0 0 1 455.6 87.4L482.2 168.2A760 760 0 0 0 392.5 204.2Z"/>
+      <path class="stone" style="--n:6" d="M482.2 168.2L455.6 87.4A845 845 0 0 1 559.6 60.4L575.8 143.8A760 760 0 0 0 482.2 168.2Z"/>
+      <path class="stone" style="--n:7" d="M575.8 143.8L559.6 60.4A845 845 0 0 1 666.2 46.7L671.7 131.5A760 760 0 0 0 575.8 143.8Z"/>
+      <path class="stone" style="--n:7" d="M768.3 131.5L773.8 46.7A845 845 0 0 1 880.4 60.4L864.2 143.8A760 760 0 0 0 768.3 131.5Z"/>
+      <path class="stone" style="--n:6" d="M864.2 143.8L880.4 60.4A845 845 0 0 1 984.4 87.4L957.8 168.2A760 760 0 0 0 864.2 143.8Z"/>
+      <path class="stone" style="--n:5" d="M957.8 168.2L984.4 87.4A845 845 0 0 1 1084.2 127.5L1047.5 204.2A760 760 0 0 0 957.8 168.2Z"/>
+      <path class="stone" style="--n:4" d="M1047.5 204.2L1084.2 127.5A845 845 0 0 1 1178.0 179.9L1132.0 251.3A760 760 0 0 0 1047.5 204.2Z"/>
+      <path class="stone" style="--n:3" d="M1132.0 251.3L1178.0 179.9A845 845 0 0 1 1264.5 243.8L1209.7 308.8A760 760 0 0 0 1132.0 251.3Z"/>
+      <path class="stone" style="--n:2" d="M1209.7 308.8L1264.5 243.8A845 845 0 0 1 1342.1 318.2L1279.5 375.7A760 760 0 0 0 1209.7 308.8Z"/>
+      <path class="stone" style="--n:1" d="M1279.5 375.7L1342.1 318.2A845 845 0 0 1 1409.7 401.8L1340.3 450.9A760 760 0 0 0 1279.5 375.7Z"/>
+      <path class="stone" style="--n:0" d="M1340.3 450.9L1409.7 401.8A845 845 0 0 1 1466.1 493.3L1391.0 533.2A760 760 0 0 0 1340.3 450.9Z"/>
+      <path class="key" style="--n:8" d="M673.1 153.5L663.8 7.8A884 884 0 0 1 776.2 7.8L766.9 153.5A738 738 0 0 0 673.1 153.5Z"/>
+  </svg>
+</body>
+</html>
