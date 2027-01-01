@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-look="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>One step. Three phases. | Keystone</title>
+<meta name="description" content="The last step of a staircase came out wrong. Follow it from the drawing to the lesson.">
+<meta property="og:title" content="One step. Three phases. | Keystone"><meta property="og:description" content="The last step of a staircase came out wrong. Follow it from the drawing to the lesson."><meta property="og:type" content="website">
+<meta name="theme-color" content="#e2e5e7">
+<link rel="stylesheet" href="../../part.css">
+<link rel="stylesheet" href="../../step.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brand/brand.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header>
+  <a class="brand k-logo" href="../../index.html" aria-label="Keystone, home"><svg viewBox="2 -8 96 78" aria-hidden="true"><path d="M95.90 47.00A46 46 0 0 0 87.56 23.44L70.39 37.34A24 24 0 0 1 73.81 47.01Z"/><path d="M4.10 47.00A46 46 0 0 1 12.44 23.44L29.61 37.34A24 24 0 0 0 26.19 47.01Z"/><path d="M83.79 18.78A46 46 0 0 0 62.48 5.72L57.88 27.33A24 24 0 0 1 66.62 32.69Z"/><path d="M16.21 18.78A46 46 0 0 1 37.52 5.72L42.12 27.33A24 24 0 0 0 33.38 32.69Z"/><path d="M74 53H96V68H74ZM4 53H26V68H4Z"/><path class="key" d="M39.03 -3.90Q50 -7 60.97 -3.90L54.01 29.39Q50 28 45.99 29.39Z"/></svg><i></i></a>
+  <nav aria-label="Main"><a href="../../digital-twin/index.html">Digital Twin</a><a href="../../tools/index.html">Tools on site</a><a href="../../community/index.html">Community</a><a href="../../examples/index.html" aria-current="true">Examples</a></nav>
+<details class="k-menu"><summary>Explore</summary><div class="k-panel"><section class="work on-dark"><h2>Try the dashboard</h2><p>A demo with made-up sites. What you change stays in your browser.</p><ul><li><a href="/app/">Dashboard demo</a></li><li><a href="/app/organisation/">Organisation demo</a></li><li class="phone"><a href="/status/">What works today</a></li></ul></section><section><h2><a href="/digital-twin/">Digital Twin</a></h2><ul><li><a href="/digital-twin/what-is-it/">What is a digital twin?</a></li><li><a href="/digital-twin/look-ahead/">Look ahead</a></li><li><a href="/digital-twin/mismatch-check/">Do the drawings agree?</a></li><li><a href="/digital-twin/project-record/">A memory that lasts</a></li><li><a href="/digital-twin/strength-check/">Where does the weight go?</a></li><li><a href="/digital-twin/what-if/">What if?</a></li></ul></section><section><h2><a href="/tools/">Tools on site</a></h2><ul><li><a href="/tools/bridge-inspection/">Bridge detective</a></li><li><a href="/tools/laser-meter/">Laser meter</a></li><li><a href="/tools/rebar-scanner/">Steel finder</a></li><li><a href="/tools/rebound-hammer/">Bounce test</a></li><li><a href="/tools/total-station/">Is it straight?</a></li></ul></section><section><h2><a href="/community/">Community</a></h2><ul><li><a href="/community/opportunities/">Work near you</a></li><li><a href="/community/profiles/">Know who answers</a></li><li><a href="/community/questions/">Ask without names</a></li><li><a href="/community/stories/">Site stories</a></li><li><a href="/community/tool-workshop/">Tool workshop</a></li></ul></section><section><h2><a href="/examples/">Examples</a></h2><ul><li><a href="/examples/apartment-building/">Apartment building</a></li><li><a href="/examples/cable-bridge/">Cable bridge</a></li><li><a href="/examples/city-road/">City road</a></li><li><a href="/examples/metro-tunnel/">Metro tunnel</a></li><li><a href="/examples/one-step/">One step, three phases</a></li><li><a href="/examples/retaining-wall/">Hill road wall</a></li><li><a href="/examples/river-bridge/">River bridge</a></li><li><a href="/examples/staircase/">Staircase</a></li><li><a href="/examples/water-tank/">Water tank</a></li></ul></section></div></details></header>
+<main id="main">
+<section class="top"><div><p class="where"><a href="../index.html">Examples</a> / One step, three phases</p><h1>One step. Three phases.</h1></div><p>The last step of a staircase came out wrong. Follow it from the drawing to the lesson.</p></section>
+
+<noscript><p class="calm">This page needs JavaScript to move.</p></noscript>
+<figure class="stairs"><svg id="stairs" viewBox="0 0 900 300" role="img" aria-label="The top of a staircase. The last step changes height with the reading"></svg></figure>
+<div class="flow">
+<section class="st"><p class="no"><b>1</b> Digital Twin</p><div class="in"><h2>What should it be?</h2><dl><div><dt>Part</dt><dd>Family flats, first floor, step 20</dd></div><div><dt>Height</dt><dd>150 mm</dd></div><div><dt>Who says so</dt><dd>Architect’s drawing</dd></div></dl></div></section>
+<section class="st"><p class="no"><b>2</b> Tools on site</p><div class="in"><h2>What is it really?</h2><label class="slide"><span>Height you measure: <output id="mm">210</output> mm</span><input type="range" id="height" min="130" max="220" value="210"></label><div class="pick"><span id="tool-l">Measured with</span><div class="chips2" id="tool" role="group" aria-labelledby="tool-l"><button type="button" class="button line" aria-pressed="true">Steel tape</button><button type="button" class="button line" aria-pressed="false">Laser meter</button></div></div><button type="button" class="button" id="save">Save this reading</button><ol id="log" aria-label="Saved readings"></ol></div></section>
+<section class="st"><p class="no"><b>3</b> Digital Twin</p><div class="in"><h2>Does it matter?</h2><div class="pick"><span id="limit-l">Difference an engineer allows</span><div class="chips2" id="limit" role="group" aria-labelledby="limit-l"><button type="button" class="button line" aria-pressed="true">Not agreed yet</button><button type="button" class="button line" aria-pressed="false">10 mm either way</button></div></div><p class="verdict" id="say" role="status"></p><div id="decide" hidden><label>Your reason<input id="why" maxlength="120" autocomplete="off"></label><div class="chips2"><button type="button" class="button" data-d="Fix it">Fix it</button><button type="button" class="button line" data-d="Accept it">Accept it</button></div></div><p id="signed" role="status"></p></div></section>
+<section class="st"><p class="no"><b>4</b> Community</p><div class="in"><h2>Who else should know?</h2><p>Nothing leaves the project by itself. Write the lesson in your own words.</p><label>Your lesson<textarea id="lesson" rows="3" maxlength="280"></textarea></label><div class="chips2"><button type="button" class="button line" id="example">Use an example</button><button type="button" class="button" id="share">Check before sharing</button></div><p id="wall" role="status"></p></div></section>
+</div>
+<p class="calm">A made-up site. Nothing you type is saved or sent. The tape is taken as right to 3 mm, the laser to 2 mm, and the 10 mm limit is only an example.</p>
+<section class="know"><div><h2>Good to know</h2><p>Keystone shows the difference. It never says a stair is safe. An engineer decides, and the reason stays.</p></div><div><h2>Where it stands</h2><p>Planned. This page is a sample of how the three parts will work together.</p></div></section>
+<a class="next" href="../../status/index.html"><span>Next</span><b>What works today</b></a>
+</main>
+<footer><span class="k-logo big on-dark" role="img" aria-label="Keystone, Civil Engineering Intelligence"><svg viewBox="2 -8 96 78" aria-hidden="true"><path d="M95.97 48.30A46 46 0 0 0 92.06 31.38L72.26 41.03A24 24 0 0 1 73.94 48.30Z"/><path d="M4.03 48.30A46 46 0 0 1 7.94 31.38L27.74 41.03A24 24 0 0 0 26.06 48.30Z"/><path d="M90.57 28.32A46 46 0 0 0 79.64 14.82L66.08 32.18A24 24 0 0 1 70.77 37.98Z"/><path d="M9.43 28.32A46 46 0 0 1 20.36 14.82L33.92 32.18A24 24 0 0 0 29.23 37.98Z"/><path d="M76.96 12.73A46 46 0 0 0 61.22 5.39L56.64 26.94A24 24 0 0 1 63.40 30.09Z"/><path d="M23.04 12.73A46 46 0 0 1 38.78 5.39L43.36 26.94A24 24 0 0 0 36.60 30.09Z"/><path d="M74 51.7H96V68H74ZM4 51.7H26V68H4Z"/><path class="key" d="M39.03 -3.90Q50 -7 60.97 -3.90L54.01 29.39Q50 28 45.99 29.39Z"/></svg><span><i></i><b></b></span></span><span>Civil engineering, finally intelligent.</span><a href="../../index.html">Back to the home page</a></footer>
+<script src="../../step.js"></script>
+<script src="../../nudge.js"></script>
+<script src="/brand/menu.js"></script>
+</body>
+</html>
